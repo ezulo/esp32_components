@@ -1,0 +1,5 @@
+menu "Buzzer Configuration"
+    config BUZZER_HIGH_DELAY
+        int "How long (ms) the buzzer should buzz for."
+        default 50
+endmenu

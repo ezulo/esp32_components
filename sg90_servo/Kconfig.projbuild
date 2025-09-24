@@ -1,0 +1,14 @@
+menu "SR90 Servo Configuration"
+    config SERVO_ANGLE_ALARM_HIGH
+        string "Set the servo to this angle when alarm is HIGH."
+        default "0.0"
+    config SERVO_ANGLE_ALARM_LOW
+        string "Set the servo to this angle when alarm is LOW."
+        default "180.0"
+    config SERVO_ANGLE_MAX
+        string "Angle max (for servo cfg)"
+        default "360.0"
+    config SERVO_CHANNEL
+        int "Servo channel (for servo cfg) don't change unless you know what you're doing."
+        default 0
+endmenu
